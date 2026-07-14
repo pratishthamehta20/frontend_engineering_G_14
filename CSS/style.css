@@ -1,0 +1,58 @@
+/*Google Font*/
+body{
+    background-color: #F8F5F2;      /* Soft Cream */
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    padding: 40px;
+    margin: 0;
+    background-color: pink !important;
+
+
+}
+
+/* Content Box */
+.container{
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+    background-color: #FFF8F6;      /* Pastel Pink */
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Main Heading */
+h1{
+    font-family: 'Playfair Display', serif;
+    color: #6D597A;                 /* Lavender */
+    font-size: 50px;
+    margin-bottom: 25px;
+    color: blue !important;
+}
+
+
+/* Heading 2 */
+h2{
+    color: #52796F;                 /* Sage Green */
+    font-size: 30px;
+}
+
+/* Paragraph */
+p{
+    color: #5C677D;                 /* Soft Grey Blue */
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* Heading 3 */
+h3{
+    color: #9C89B8;                 /* Lilac */
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+}
+
+/* Heading 4 */
+h4{
+    color: #E5989B;                 /* Dusty Rose */
+    font-size: 24px;
+}
